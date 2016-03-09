@@ -4,6 +4,8 @@ Mostly a dump of useful references for designing things.
 
 ## Electronic
 
+* [[Components|electronic_components]]
+
 ## Electrical
 
 ## Mechanical
