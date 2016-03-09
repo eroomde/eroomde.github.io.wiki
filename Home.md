@@ -1,3 +1,5 @@
+Mostly a dump of useful references for designing things.
+
 # Design Resources
 
 ## Electronic
