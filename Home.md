@@ -8,6 +8,8 @@ Mostly a dump of useful references for designing things.
 
 ## Electrical
 
+* [[Switches|switches]]
+
 ## Mechanical
 
 ### Power Transmission
