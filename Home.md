@@ -13,10 +13,14 @@ Mostly a dump of useful references for designing things.
 
 ## Mechanical
 
+### Seals
+
+* [James Walker O-Ring Guide](https://www.jameswalker.biz/nb/pdf_docs/3-o-ring-guide-issue-7)
+* [Parker Seals](http://www.parker.com/literature/Engineered%20Polymer%20Systems/5350.pdf)
+
 ### Power Transmission
 
 * [NSK Roller Bearings Catalogue](http://www.jp.nsk.com/app01/en/ctrg/index.cgi?rm=pdfView&pno=e1102m)
-* [Parker Seals](http://www.parker.com/literature/Engineered%20Polymer%20Systems/5350.pdf)
 
 ### Adhesives and Lubricants
 
