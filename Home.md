@@ -17,6 +17,7 @@ Mostly a dump of useful references for designing things.
 
 * [James Walker O-Ring Guide](https://www.jameswalker.biz/nb/pdf_docs/3-o-ring-guide-issue-7)
 * [Parker Seals](http://www.parker.com/literature/Engineered%20Polymer%20Systems/5350.pdf)
+* [Dowty Washer Size Guide](http://supaseal.co.uk/datasheets/bonded_seals.pdf)
 
 ### Power Transmission
 
