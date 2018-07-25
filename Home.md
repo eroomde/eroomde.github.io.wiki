@@ -21,7 +21,7 @@ Mostly a dump of useful references for designing things.
 
 ### Power Transmission
 
-* [NSK Roller Bearings Catalogue](http://www.jp.nsk.com/app01/en/ctrg/index.cgi?rm=pdfView&pno=e1102m)
+* [NSK Roller Bearings Catalogue](http://www.nsk-literature.com/en/rolling-bearings/offline/download.pdf)
 
 ### Adhesives and Lubricants
 
