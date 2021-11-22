@@ -13,6 +13,10 @@ Mostly a dump of useful references for designing things.
 
 ## Mechanical
 
+### Fixings
+
+* [RS's fixings guide](https://docs.rs-online.com/1d0d/0900766b816b0740.pdf)
+
 ### Seals
 
 * [James Walker O-Ring Guide](https://www.jameswalker.biz/nb/pdf_docs/3-o-ring-guide-issue-7)
