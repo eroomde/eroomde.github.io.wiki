@@ -31,3 +31,9 @@ Mostly a dump of useful references for designing things.
 
 * [Loctite Threadlocking Guide](http://na.henkel-adhesives.com/us/content_data/168592_LT4985_Threadlocking_Guide.pdf)
 
+Buying:
+
+### 3D print heat-press inserts
+
+* [Brass unheaded ones](https://shop4fasteners.co.uk/fasteners/threaded-inserts/heat-ultrasonic-threaded-inserts-for-thermoplastics-brass.html)
+
