@@ -25,11 +25,11 @@ Mostly a dump of useful references for designing things.
 
 ### Power Transmission
 
-* [NSK Roller Bearings Catalogue](http://www.nsk-literature.com/en/rolling-bearings/offline/download.pdf)
+* [NSK Roller Bearings Catalogue](https://www.nsk.com/content/dam/nsk/am/pt_br/product/roller-bearings-/needle-roller-bearings/doc%202.pdf)
 
 ### Adhesives and Lubricants
 
-* [Loctite Threadlocking Guide](http://na.henkel-adhesives.com/us/content_data/168592_LT4985_Threadlocking_Guide.pdf)
+* [Loctite Threadlocking Guide](https://www.ellsworth.com/globalassets/literature-library/manufacturer/henkel-loctite/henkel-loctite-user-guide-threadlocking.pdf)
 
 Buying:
 
