@@ -37,3 +37,7 @@ Buying:
 
 * [Brass unheaded ones](https://shop4fasteners.co.uk/fasteners/threaded-inserts/heat-ultrasonic-threaded-inserts-for-thermoplastics-brass.html)
 
+### Storage and Toolboxes
+
+* [RS Pro Peli Knockoffs](https://docs.rs-online.com/03c8/A700000015370789.pdf)
+
